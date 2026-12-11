@@ -5,6 +5,8 @@ function App() {
       <Navbar />
       <About />
       <Education />
+      <Projects />
+      <Certifications />
       <Skills />
       <Contact />
       <Footer />
