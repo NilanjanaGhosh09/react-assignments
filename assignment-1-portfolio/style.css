@@ -119,3 +119,70 @@ body {
     padding: 18px;
   }
 }
+/* Extra header text */
+.header-small {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Projects and Certifications */
+.project,
+.cert {
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+.project:last-child,
+.cert:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.project-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.project-head h3 {
+  font-size: 1.05rem;
+}
+.project-date {
+  color: #666;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.tech {
+  font-style: italic;
+  color: #3730a3;
+  margin: 4px 0;
+}
+.project-links a {
+  display: block;
+  color: #4f46e5;
+  word-break: break-all;
+  font-size: 0.9rem;
+}
+.project ul {
+  margin: 10px 0 0 20px;
+}
+.project li {
+  margin-bottom: 6px;
+}
+.cert-detail {
+  color: #555;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* Skills rows */
+.skill-row {
+  margin-bottom: 10px;
+}
+
+/* Links in contact */
+.contact a {
+  color: #4f46e5;
+  word-break: break-all;
+}
