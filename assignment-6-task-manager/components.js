@@ -1,6 +1,5 @@
 
-const { Link: ComponentLink, NavLink } = ReactRouterDOM;
-
+const { Link, NavLink } = ReactRouterDOM;
 function Navbar() {
   return (
     <header className="navbar">
