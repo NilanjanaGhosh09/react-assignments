@@ -3,6 +3,7 @@ const {
   Routes,
   Route,
   Navigate,
+  Link,
   useNavigate,
   useParams
 } = ReactRouterDOM;
