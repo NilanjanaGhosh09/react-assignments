@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5ee;
+  color: #222;
+}
+
+.container { max-width: 1100px; margin: auto; padding: 20px; }
+
+h1 { text-align: center; color: #2e6b34; }
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15);
+  margin-bottom: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.filters { display: flex; gap: 10px; flex-wrap: wrap; }
+.filters input, .filters select { flex: 1; min-width: 200px; }
+
+.buttons { margin-top: 12px; display: flex; gap: 8px; }
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ddd;
+  margin-right: 6px;
+}
+.btn.primary { background: #2e6b34; color: #fff; }
+.btn.danger  { background: #c0392b; color: #fff; }
+
+.error { color: #c0392b; margin: 8px 0 0; }
+.count { font-weight: bold; }
+.empty { text-align: center; padding: 30px; color: #777; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+}
+th, td { padding: 10px; border-bottom: 1px solid #e3e3e3; text-align: left; }
+th { background: #2e6b34; color: #fff; }
